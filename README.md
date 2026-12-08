@@ -1,11 +1,11 @@
-# SignStream API (Go)
+# SignSide — Go backend
 
-A Go backend for **SignStream**, a sign language avatar for YouTube videos, written by
+A Go backend for **SignSide** (called SignStream in the original code), a sign language avatar for YouTube videos, written by
 [Ayush Bhagwat](https://github.com/MidNight91119).
 
-SignStream won the OpenAI hackathon as a TypeScript project
-([rshdhere/avatar-sign](https://github.com/rshdhere/avatar-sign)). After the event I rewrote
-its backend from scratch in Go: this repo.
+Our team won first prize at the OpenAI DevDay Exchange Community Hackathon in New Delhi with
+[the original TypeScript project](https://github.com/rshdhere/avatar-sign). After the event I
+rewrote the backend in Go. [Explore the demo and a recorded API response](https://ayushbhagwat.com/projects/signside).
 
 It serves the same HTTP API as the original. The original web app and Chrome extension run
 against it without changes, and on the same input it returns the same sign tracks, checked
@@ -162,4 +162,6 @@ winning project at the OpenAI hackathon ([original TypeScript repo](https://gith
 
 ## License
 
-[MIT](LICENSE)
+Ayush’s original Go code is available under the [MIT license](LICENSE).
+Material from the team’s original implementation retains its [Apache 2.0 license](LICENSES/Apache-2.0.txt).
+See the [third-party credits](THIRD_PARTY_NOTICES.md) for details.
